@@ -1,7 +1,7 @@
 # Codex 中文 Skills 包一键安装脚本 (Windows PowerShell)
 $ErrorActionPreference = "Stop"
 
-$RepoUrl = "https://github.com/<你的用户名>/codex-chinese-skills.git"
+$RepoUrl = "https://github.com/wht0224/codex-chinese-skills.git"
 $TmpDir = Join-Path $env:TEMP ("codex-chinese-skills-" + [guid]::NewGuid().ToString("N"))
 
 Write-Host "==> 克隆 codex-chinese-skills ..." -ForegroundColor Cyan

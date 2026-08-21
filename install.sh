@@ -2,7 +2,7 @@
 # Codex 中文 Skills 包一键安装脚本 (macOS / Linux)
 set -e
 
-REPO_URL="https://github.com/<你的用户名>/codex-chinese-skills.git"
+REPO_URL="https://github.com/wht0224/codex-chinese-skills.git"
 TMP_DIR="$(mktemp -d)"
 
 echo "==> 克隆 codex-chinese-skills ..."

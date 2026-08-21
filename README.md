@@ -18,16 +18,16 @@
 
 ```bash
 # macOS / Linux
-curl -fsSL https://raw.githubusercontent.com/<你的用户名>/codex-chinese-skills/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/wht0224/codex-chinese-skills/main/install.sh | sh
 
 # Windows (PowerShell)
-irm https://raw.githubusercontent.com/<你的用户名>/codex-chinese-skills/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/wht0224/codex-chinese-skills/main/install.ps1 | iex
 ```
 
 ### 手动安装
 
 ```bash
-git clone https://github.com/<你的用户名>/codex-chinese-skills.git
+git clone https://github.com/wht0224/codex-chinese-skills.git
 
 # 用户级安装（所有项目可用）
 cp -r codex-chinese-skills/.codex/skills/* ~/.codex/skills/
